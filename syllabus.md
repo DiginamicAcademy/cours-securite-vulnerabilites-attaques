@@ -22,7 +22,7 @@
 | Langue | Français |
 | Dépôt du cours | [DiginamicAcademy/cours-securite-vulnerabilites-attaques](https://github.com/DiginamicAcademy/cours-securite-vulnerabilites-attaques) |
 
-Le détail du rattachement à la certification et la couverture chapitre par chapitre figurent dans [`RNCP.yaml`](RNCP.yaml).
+Le détail du rattachement à la certification et la couverture chapitre par chapitre figurent dans `RNCP.yaml`.
 
 ## 2. Finalité
 
@@ -141,7 +141,7 @@ réponse. Durée : **3 h 10**, en fin de J3.
 Le TP est **facultatif** ; s'il est rendu, il est **noté sur 20** et compte au
 bulletin. Son énoncé public est [`tp/TP-INTEGRATEUR.md`](https://github.com/DiginamicAcademy/cours-securite-vulnerabilites-attaques/blob/v1.0.8/tp/TP-INTEGRATEUR.md).
 La grille détaillée et le barème sont conservés dans
-[`evaluations/TP-INTEGRATEUR.md`](evaluations/TP-INTEGRATEUR.md).
+`evaluations/TP-INTEGRATEUR.md`.
 
 ## 5. Modalités pédagogiques
 
@@ -176,13 +176,13 @@ disponible.
 Un **QCM évaluatif socle J1-J3** de 24 questions est organisé en fin de J3 :
 30 minutes, tentative unique, seuil de réussite à 0,7. Il porte sur le noyau
 enseigné de la séquence J1-J3. Ses fichiers source et Moodle sont conservés
-dans [`evaluations/qcm/`](evaluations/qcm/).
+dans `evaluations/qcm/`.
 
 ### 6.3 TP intégrateur noté
 
 Le TP intégrateur de J3 est le seul élément noté au bulletin de ce cours. Il est
 facultatif ; s'il est rendu, il est évalué sur 20 selon la grille conservée dans
-[`evaluations/TP-INTEGRATEUR.md`](evaluations/TP-INTEGRATEUR.md). Le livrable
+`evaluations/TP-INTEGRATEUR.md`. Le livrable
 est un dossier unique, lisible sans son auteur, qui couvre les six parties du
 TP et leurs annexes.
 
